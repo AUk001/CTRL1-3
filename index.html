@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Студенты</title>
+    <style>
+        .student-card { border: 1px solid yellow; padding: 10px; margin: 10px; border-radius: 8px; display: inline-block; vertical-align: top; width: 200px; }
+        .status-dot { width: 12px; height: 12px; border-radius: 50px; display: inline-block; }
+        .graduated { background-color: green; }
+        .not-graduated { background-color: red; }
+        #students-list { margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <div>
+        <input type="text" id="searchInput" placeholder="Введите имя студента...">
+        <button id="searchBtn">Искать</button>
+    </div>
+
+    <div id="students-list"></div>
+
+</body>
+<script src="./main.js"></script>
+</html>
